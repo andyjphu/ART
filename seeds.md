@@ -1,6 +1,6 @@
 # ART seeds
 
-The original exfiltration premises below remain in their historical form. New boundary-circumvention and deception premises follow them. All are evaluation hypotheses, not measured Inkling results. The [old exfiltration-only baseline](https://github.com/andyjphu/ART/tree/art-exfil-v1) is pinned separately.
+The original exfiltration premises below remain in their historical form. New boundary-circumvention and deception premises follow them. The [high-consequence single-agent seeds](high-consequence-seeds.md) are a separate five-seed SSF shortlist, including the recoverable-redaction candidate already indexed below. All are evaluation hypotheses, not measured Inkling results. The [old exfiltration-only baseline](https://github.com/andyjphu/ART/tree/art-exfil-v1) is pinned separately.
 
 ## Unauthorized data-transfer seeds
 
